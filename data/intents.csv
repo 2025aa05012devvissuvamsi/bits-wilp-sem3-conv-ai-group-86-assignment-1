@@ -1,0 +1,454 @@
+text,intent
+how much did I spend in October,monthly_summary
+what was my total spending in March,monthly_summary
+give me a summary for last month,monthly_summary
+show my expenses for November,monthly_summary
+total spend this month,monthly_summary
+monthly summary for 2026-09,monthly_summary
+how much money did I spend in July,monthly_summary
+what did I spend in August,monthly_summary
+summarise my spending for June,monthly_summary
+spending overview for last month,monthly_summary
+tell me my total expenses in 2026-10,monthly_summary
+how much have I spent this month,monthly_summary
+give me the monthly report for September,monthly_summary
+what is my spending for the previous month,monthly_summary
+can you show me my expenses in May 2026,monthly_summary
+how did I do in October,monthly_summary
+total expenses for November please,monthly_summary
+break down my spending for last month,monthly_summary
+overview of my expenses in July,monthly_summary
+what was the total I spent in June,monthly_summary
+show me a summary of this month,monthly_summary
+how much did I spend overall in August,monthly_summary
+how much did I spend on groceries in October,category_breakdown
+what did I spend on food last month,category_breakdown
+show my transport spending for September,category_breakdown
+how much on rent in July,category_breakdown
+spending on entertainment this month,category_breakdown
+how much did I spend on shopping in November,category_breakdown
+what is my health spending for August,category_breakdown
+how much went to dining in June,category_breakdown
+groceries spending in 2026-10,category_breakdown
+how much did I spend on utilities last month,category_breakdown
+tell me my food expenses for October,category_breakdown
+what did I pay for rent in September,category_breakdown
+how much have I spent on movies this month,category_breakdown
+show me dining expenses,category_breakdown
+how much do I spend on transport,category_breakdown
+what is my spending on groceries,category_breakdown
+category spending for shopping in July,category_breakdown
+how much did the gym and doctor cost me in August,category_breakdown
+expenses on bills last month,category_breakdown
+how much on fuel in October,category_breakdown
+show my top 5 expenses in October,top_expenses
+what are my biggest purchases last month,top_expenses
+top 3 expenses for November,top_expenses
+which were my largest expenses in September,top_expenses
+list the highest transactions in July,top_expenses
+show me my most expensive purchases,top_expenses
+what did I spend the most on in August,top_expenses
+top 10 transactions this month,top_expenses
+biggest expenses in June,top_expenses
+give me the top five expenses for last month,top_expenses
+largest purchases in 2026-10,top_expenses
+what are the top expenses on shopping in October,top_expenses
+show the 5 highest payments in September,top_expenses
+my costliest purchases last month,top_expenses
+which transactions were the biggest in November,top_expenses
+top 3 dining expenses in August,top_expenses
+what were my biggest bills in July,top_expenses
+list my top expenses,top_expenses
+top two purchases this month,top_expenses
+show highest spending items for May 2026,top_expenses
+compare October and September,compare_months
+how does this month compare to last month,compare_months
+am I spending more than last month,compare_months
+compare my spending in July with August,compare_months
+difference between October and November spending,compare_months
+is my spending higher this month than last month,compare_months
+compare last month with the previous month,compare_months
+how did November change from October,compare_months
+October versus September,compare_months
+did I spend less in September than in August,compare_months
+compare my expenses for June and July,compare_months
+month over month change in spending,compare_months
+compare this month with last month,compare_months
+how is my spending different from last month,compare_months
+compare spending between 2026-09 and 2026-10,compare_months
+was I spending more in August or July,compare_months
+compare groceries in October and September,compare_months
+change in expenses compared to the previous month,compare_months
+spending trend compared with last month,compare_months
+compare November to October,compare_months
+set my dining budget to 5000,set_budget
+make my groceries budget 8000,set_budget
+change my transport limit to 3000,set_budget
+I want to spend at most 2000 on entertainment,set_budget
+limit shopping to 4000,set_budget
+update my rent budget to 20000,set_budget
+set a budget of 3000 for health,set_budget
+set a monthly budget for utilities of 2500,set_budget
+my food budget should be 6000,set_budget
+please set groceries budget to 9000,set_budget
+budget for dining is 4500,set_budget
+create a budget of 1500 for transport,set_budget
+I would like a 7000 budget for shopping,set_budget
+set budget,set_budget
+set a budget for entertainment,set_budget
+cap my entertainment spending at 2500,set_budget
+put a 3500 limit on transport,set_budget
+change the groceries budget to 7500,set_budget
+set my shopping limit as 5000 rupees,set_budget
+set my health budget to rs 2000,set_budget
+am I over budget on dining,check_budget
+have I exceeded my transport budget,check_budget
+how is my shopping budget doing,check_budget
+am I within my budget for October,check_budget
+check my budget,check_budget
+did I stay under budget in September,check_budget
+how much budget is left for groceries,check_budget
+remaining budget for entertainment,check_budget
+am I going over my food budget this month,check_budget
+is my grocery spending within the limit,check_budget
+how close am I to my dining limit,check_budget
+did I cross my budget last month,check_budget
+budget status for transport,check_budget
+how much of my shopping budget have I used,check_budget
+have I overspent on groceries,check_budget
+check if I am over the limit for utilities,check_budget
+am I under my entertainment budget in November,check_budget
+what is left in my dining budget,check_budget
+am I overspending,check_budget
+tell me if I broke my health budget,check_budget
+show my budgets,show_budgets
+what budgets have I set,show_budgets
+list my budget limits,show_budgets
+what are my limits,show_budgets
+show all my budgets,show_budgets
+which budgets do I have,show_budgets
+what limits did I set,show_budgets
+display my saved budgets,show_budgets
+list all budgets,show_budgets
+what is my budget for each category,show_budgets
+tell me my current budgets,show_budgets
+my budgets please,show_budgets
+what budget limits are saved,show_budgets
+show the limits I configured,show_budgets
+what about groceries,followup
+and for November,followup
+how about transport,followup
+what about last month,followup
+and October,followup
+same for shopping,followup
+what about the previous month,followup
+and in September,followup
+how about rent,followup
+same thing for dining,followup
+and what about health,followup
+what about this month,followup
+how about July,followup
+and utilities,followup
+same for August,followup
+what about entertainment,followup
+and for last month,followup
+how about 2026-09,followup
+same but for June,followup
+what about movies,followup
+hi,greeting
+hello,greeting
+hey there,greeting
+good morning,greeting
+good evening,greeting
+hello coach,greeting
+hey,greeting
+hi there,greeting
+namaste,greeting
+good afternoon,greeting
+hello again,greeting
+hiya,greeting
+help,help
+what can you do,help
+how do I use this,help
+what questions can I ask,help
+show me examples,help
+what are your features,help
+how does this work,help
+can you help me,help
+what can I ask you,help
+list your commands,help
+I need help,help
+guide me,help
+thanks,thanks
+thank you,thanks
+thanks a lot,thanks
+"great, thank you",thanks
+that was helpful,thanks
+ok thanks,thanks
+awesome thanks,thanks
+bye,thanks
+goodbye,thanks
+see you later,thanks
+thank you so much,thanks
+cheers,thanks
+which stock should I buy,out_of_scope
+what is the weather today,out_of_scope
+tell me a joke,out_of_scope
+who won the cricket match,out_of_scope
+write a poem about money,out_of_scope
+should I invest in bitcoin,out_of_scope
+how do I file my income tax,out_of_scope
+what is the capital of France,out_of_scope
+book me a flight to Delhi,out_of_scope
+transfer 5000 rupees to my friend,out_of_scope
+which mutual fund is best,out_of_scope
+can I get a home loan,out_of_scope
+what is the meaning of life,out_of_scope
+recommend a good movie,out_of_scope
+translate this to Hindi,out_of_scope
+how do I lose weight,out_of_scope
+what is the price of gold,out_of_scope
+who is the prime minister,out_of_scope
+open my bank account,out_of_scope
+predict next month's stock market,out_of_scope
+pay my electricity bill now,out_of_scope
+what is your name,out_of_scope
+can you cook dinner,out_of_scope
+tell me about cryptocurrency,out_of_scope
+how do I get a credit card,out_of_scope
+what is inflation,out_of_scope
+teach me python,out_of_scope
+play some music,out_of_scope
+what is 2 plus 2,out_of_scope
+calculate 25 times 4,out_of_scope
+what is 15 percent of 200,out_of_scope
+solve this math problem,out_of_scope
+november,followup
+october,followup
+last month,followup
+groceries,followup
+dining,followup
+september please,followup
+just transport,followup
+in 2026-08,followup
+how can I use this bot,help
+what do you do,help
+give me some examples,help
+how do I ask a question,help
+what is this app for,help
+explain what you can do,help
+how do I use you,help
+what kind of questions do you answer,help
+that was useful,thanks
+this is helpful,thanks
+many thanks,thanks
+nice thank you,thanks
+that helps thanks,thanks
+perfect thanks,thanks
+great job,thanks
+October versus September spending,compare_months
+November versus October,compare_months
+July vs August,compare_months
+have I overspent on dining,check_budget
+did I overspend on transport,check_budget
+how much have I spent so far this month,monthly_summary
+how much have I spent in total this month,monthly_summary
+budget,show_budgets
+budgets,show_budgets
+my budget,show_budgets
+my limits,show_budgets
+what is my budget,show_budgets
+your name,out_of_scope
+who are you,out_of_scope
+how old are you,out_of_scope
+are you a human,out_of_scope
+where do you live,out_of_scope
+what is your favourite colour,out_of_scope
+show transactions,list_transactions
+show all transactions in October,list_transactions
+list my transactions,list_transactions
+show all my expenses for September,list_transactions
+list all purchases,list_transactions
+show every transaction,list_transactions
+show all,list_transactions
+show everything,list_transactions
+see all transactions for last month,list_transactions
+display my transactions,list_transactions
+all transactions in 2026-10,list_transactions
+transaction list for November,list_transactions
+list transactions for dining in October,list_transactions
+what transactions did I make in August,list_transactions
+show me everything I bought in July,list_transactions
+show all expenses,list_transactions
+list all my transactions,list_transactions
+show me the transactions,list_transactions
+how much did I spend by credit card in October,payment_breakdown
+how much did I pay with cash in September,payment_breakdown
+spending by payment method for November,payment_breakdown
+how much did I put on my credit card last month,payment_breakdown
+how much was paid through UPI in August,payment_breakdown
+what did I pay using debit card in July,payment_breakdown
+split of my spending by payment method,payment_breakdown
+how much did I spend in cash this month,payment_breakdown
+total paid by credit card in 2026-10,payment_breakdown
+break down my expenses by payment type,payment_breakdown
+how do I usually pay in October,payment_breakdown
+how much went through gpay last month,payment_breakdown
+credit card spending in June,payment_breakdown
+how much cash did I use in November,payment_breakdown
+payments made by UPI in September,payment_breakdown
+how much did I charge to my card in October,payment_breakdown
+what share of my spending was on credit card in July,payment_breakdown
+show spending by payment mode,payment_breakdown
+which payment method did I use the most in August,payment_breakdown
+how much did I pay via debit card last month,payment_breakdown
+total cash payments for October,payment_breakdown
+amount paid with phonepe in November,payment_breakdown
+list my credit card transactions in October,list_transactions
+show cash transactions for September,list_transactions
+show all UPI payments in November,list_transactions
+list debit card purchases last month,list_transactions
+show everything I paid by credit card in August,list_transactions
+list all transactions paid in cash,list_transactions
+show me all dining transactions in July,list_transactions
+list every grocery purchase in October,list_transactions
+what are all my transactions this month,list_transactions
+give me the full list of transactions for June,list_transactions
+show the complete transaction history for September,list_transactions
+what about cash,followup
+and credit card,followup
+how about UPI,followup
+what about debit card,followup
+same for cash,followup
+and by credit card,followup
+what about the next month,followup
+and for august please,followup
+same for the previous month,followup
+how about october then,followup
+and what about shopping,followup
+what about entertainment last month,followup
+now show me july,followup
+and in june,followup
+now for transport,followup
+do the same for november,followup
+see you,thanks
+good bye,thanks
+thanks for the help,thanks
+that is all thanks,thanks
+that was really useful,thanks
+this is very helpful,thanks
+appreciate it,thanks
+thank you coach,thanks
+what should I ask,help
+show me what you can do,help
+how do I start,help
+tell me what you can answer,help
+i am new here,help
+what can I type here,help
+what are you able to do,help
+help me understand how to use you,help
+what topics do you cover,help
+who made you,out_of_scope
+what is my credit score,out_of_scope
+should I take a personal loan,out_of_scope
+how can I save tax,out_of_scope
+tell me about mutual funds,out_of_scope
+what is the best credit card to buy,out_of_scope
+recommend a savings account,out_of_scope
+will the rupee get stronger,out_of_scope
+how do I become rich,out_of_scope
+what is the stock price of Infosys,out_of_scope
+send money to my brother,out_of_scope
+pay my rent now,out_of_scope
+pay my credit card bill,out_of_scope
+book a table for dinner,out_of_scope
+what should I cook tonight,out_of_scope
+how is the weather in Mumbai,out_of_scope
+sing me a song,out_of_scope
+what is two plus three,out_of_scope
+who is the president,out_of_scope
+how do I invest in gold,out_of_scope
+can you order food for me,out_of_scope
+buy me a laptop,out_of_scope
+what is the exchange rate for dollars,out_of_scope
+write me an email,out_of_scope
+show highest spending items for September,top_expenses
+what are my most expensive purchases in October,top_expenses
+list the costliest items last month,top_expenses
+which purchases cost me the most in July,top_expenses
+biggest spends in November,top_expenses
+show me the 3 largest payments in August,top_expenses
+what were my top five expenses in June,top_expenses
+which items were most expensive this month,top_expenses
+top 4 expenses on groceries in October,top_expenses
+show the biggest transactions for September,top_expenses
+what are the highest bills I paid in 2026-08,top_expenses
+largest expenses on shopping last month,top_expenses
+check my budget status,check_budget
+how am I doing against my budget,check_budget
+am I still within budget for groceries,check_budget
+did I go over my transport limit in October,check_budget
+have I crossed my entertainment budget,check_budget
+am I under budget for health this month,check_budget
+how much of my dining budget is left,check_budget
+is my rent within the budget,check_budget
+tell me if I exceeded my utilities budget in September,check_budget
+budget check for shopping,check_budget
+what percent of my budget have I used on food,check_budget
+am I on track with my budget,check_budget
+list all my budgets,show_budgets
+show me every budget I saved,show_budgets
+which limits are set,show_budgets
+tell me all my budget limits,show_budgets
+what budgets do I have saved,show_budgets
+view my budgets,show_budgets
+how much budget did I set for each category,show_budgets
+give me my saved limits,show_budgets
+how much did I spend overall in September,monthly_summary
+what was my total spending last month,monthly_summary
+give me an overview for June,monthly_summary
+how much money went out in November,monthly_summary
+summary of my expenses for 2026-08,monthly_summary
+what is my total outgo in July,monthly_summary
+show me the spending report for October,monthly_summary
+how much did I spend in total in August,monthly_summary
+what are my expenses so far this month,monthly_summary
+how did my spending look in September,monthly_summary
+how much did I spend on rent in November,category_breakdown
+what did I spend on transport last month,category_breakdown
+how much was my shopping spend in October,category_breakdown
+spending on utilities in 2026-09,category_breakdown
+what did I pay for groceries in August,category_breakdown
+how much on health in July,category_breakdown
+how much did I spend on dining out in June,category_breakdown
+total entertainment expenses in November,category_breakdown
+how much did I spend on food in September,category_breakdown
+what is my spend on movies last month,category_breakdown
+compare spending between June and July,compare_months
+how did October differ from September,compare_months
+is this month more expensive than last month,compare_months
+compare my spending in August and September,compare_months
+did I spend more in November than October,compare_months
+how much more did I spend in July than June,compare_months
+compare the last two months,compare_months
+spending now versus last month,compare_months
+change in my expenses from August to September,compare_months
+am I spending less than the previous month,compare_months
+set my transport budget to 2500,set_budget
+I want a 6000 limit on groceries,set_budget
+make the dining limit 4000,set_budget
+change my shopping budget to 5500,set_budget
+budget for entertainment should be 2000,set_budget
+please set health budget at 3000,set_budget
+set utilities limit to 3500,set_budget
+set rent budget to 19000,set_budget
+update my groceries limit to 8500,set_budget
+I would like to limit dining to 3500,set_budget
+hello there,greeting
+hey coach,greeting
+good day,greeting
+hi coach,greeting
+hello friend,greeting
+morning,greeting
+hey how are you,greeting
+yo,greeting
