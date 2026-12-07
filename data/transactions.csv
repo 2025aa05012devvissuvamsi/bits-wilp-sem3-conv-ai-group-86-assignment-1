@@ -1,0 +1,204 @@
+date,category,description,amount,payment_method
+2026-06-01,Rent,Monthly rent,18000,Credit Card
+2026-06-01,Groceries,Supermarket,1818,Credit Card
+2026-06-01,Groceries,Local market,491,UPI
+2026-06-02,Transport,Fuel,293,Credit Card
+2026-06-03,Dining,Cafe,928,Credit Card
+2026-06-03,Transport,Metro card,298,Cash
+2026-06-04,Transport,Metro card,447,UPI
+2026-06-05,Utilities,Electricity bill,2454,Credit Card
+2026-06-05,Health,Gym fee,1310,UPI
+2026-06-06,Transport,Auto rickshaw,533,Credit Card
+2026-06-07,Utilities,Internet bill,999,UPI
+2026-06-07,Dining,Food delivery,1480,UPI
+2026-06-08,Groceries,Local market,757,UPI
+2026-06-08,Groceries,Big Basket,1334,Credit Card
+2026-06-08,Dining,Lunch with friends,1069,Credit Card
+2026-06-08,Entertainment,Movie tickets,1041,Credit Card
+2026-06-09,Dining,Restaurant dinner,468,Debit Card
+2026-06-09,Transport,Cab ride,630,UPI
+2026-06-09,Entertainment,Streaming plan,267,Credit Card
+2026-06-11,Entertainment,Movie tickets,1063,UPI
+2026-06-12,Dining,Lunch with friends,854,UPI
+2026-06-12,Transport,Cab ride,423,Credit Card
+2026-06-13,Transport,Auto rickshaw,344,Credit Card
+2026-06-18,Transport,Fuel,360,Credit Card
+2026-06-19,Groceries,Big Basket,1164,Credit Card
+2026-06-19,Transport,Metro card,256,Cash
+2026-06-20,Transport,Cab ride,235,Debit Card
+2026-06-21,Transport,Cab ride,433,Credit Card
+2026-06-21,Shopping,Home items,4889,Credit Card
+2026-06-22,Transport,Metro card,333,Credit Card
+2026-06-23,Dining,Lunch with friends,1015,UPI
+2026-06-24,Groceries,Big Basket,509,Credit Card
+2026-06-25,Dining,Cafe,839,Credit Card
+2026-06-26,Dining,Restaurant dinner,163,Credit Card
+2026-06-26,Dining,Food delivery,238,Cash
+2026-06-26,Entertainment,Game purchase,523,UPI
+2026-06-29,Shopping,Headphones,3377,Credit Card
+2026-06-29,Shopping,Headphones,4558,UPI
+2026-07-01,Rent,Monthly rent,18000,Credit Card
+2026-07-01,Transport,Fuel,174,Cash
+2026-07-01,Shopping,Clothes,1381,Debit Card
+2026-07-02,Transport,Metro card,306,UPI
+2026-07-03,Transport,Metro card,557,UPI
+2026-07-03,Entertainment,Movie tickets,546,UPI
+2026-07-03,Health,Pharmacy,2405,Credit Card
+2026-07-04,Dining,Food delivery,751,Debit Card
+2026-07-04,Entertainment,Streaming plan,453,Debit Card
+2026-07-05,Utilities,Electricity bill,2374,UPI
+2026-07-05,Groceries,Local market,1585,UPI
+2026-07-05,Transport,Cab ride,546,UPI
+2026-07-06,Dining,Cafe,1079,Credit Card
+2026-07-07,Utilities,Internet bill,999,UPI
+2026-07-08,Shopping,Clothes,1352,Credit Card
+2026-07-09,Transport,Auto rickshaw,600,Debit Card
+2026-07-12,Groceries,Local market,749,UPI
+2026-07-12,Transport,Metro card,225,Debit Card
+2026-07-17,Groceries,Big Basket,1310,Credit Card
+2026-07-17,Dining,Lunch with friends,367,Credit Card
+2026-07-18,Dining,Cafe,173,Cash
+2026-07-18,Shopping,Headphones,2685,Cash
+2026-07-20,Groceries,Milk and eggs,430,Debit Card
+2026-07-20,Dining,Lunch with friends,1108,Credit Card
+2026-07-20,Transport,Cab ride,263,UPI
+2026-07-20,Transport,Auto rickshaw,391,UPI
+2026-07-21,Entertainment,Game purchase,582,UPI
+2026-07-22,Dining,Lunch with friends,1249,Credit Card
+2026-07-23,Transport,Auto rickshaw,379,UPI
+2026-07-24,Groceries,Milk and eggs,1497,Credit Card
+2026-07-25,Groceries,Big Basket,396,UPI
+2026-07-25,Dining,Lunch with friends,1462,UPI
+2026-07-25,Transport,Cab ride,605,UPI
+2026-07-26,Groceries,Milk and eggs,1693,Cash
+2026-07-29,Groceries,Milk and eggs,1495,Debit Card
+2026-07-29,Transport,Cab ride,374,Credit Card
+2026-07-29,Entertainment,Game purchase,729,Credit Card
+2026-07-31,Dining,Restaurant dinner,689,UPI
+2026-07-31,Transport,Cab ride,276,Cash
+2026-08-01,Rent,Monthly rent,18000,UPI
+2026-08-02,Groceries,Supermarket,1124,Credit Card
+2026-08-03,Transport,Cab ride,302,UPI
+2026-08-04,Groceries,Milk and eggs,498,Credit Card
+2026-08-05,Utilities,Electricity bill,2085,Credit Card
+2026-08-05,Transport,Fuel,254,Credit Card
+2026-08-06,Transport,Metro card,448,Cash
+2026-08-07,Utilities,Internet bill,999,UPI
+2026-08-07,Groceries,Local market,1404,Credit Card
+2026-08-07,Transport,Metro card,470,Cash
+2026-08-08,Groceries,Milk and eggs,1906,Credit Card
+2026-08-08,Dining,Restaurant dinner,542,UPI
+2026-08-10,Transport,Auto rickshaw,493,Credit Card
+2026-08-12,Groceries,Milk and eggs,1167,Credit Card
+2026-08-13,Transport,Auto rickshaw,331,Credit Card
+2026-08-14,Dining,Lunch with friends,525,Cash
+2026-08-14,Transport,Auto rickshaw,557,Credit Card
+2026-08-15,Groceries,Big Basket,2069,Credit Card
+2026-08-15,Dining,Cafe,661,Debit Card
+2026-08-15,Dining,Cafe,1277,Cash
+2026-08-18,Dining,Restaurant dinner,1068,UPI
+2026-08-19,Shopping,Headphones,4705,UPI
+2026-08-21,Transport,Metro card,613,Credit Card
+2026-08-22,Groceries,Big Basket,1638,Cash
+2026-08-24,Groceries,Milk and eggs,2107,Credit Card
+2026-08-24,Entertainment,Movie tickets,521,UPI
+2026-08-26,Groceries,Local market,1133,Debit Card
+2026-08-31,Entertainment,Movie tickets,259,Credit Card
+2026-09-01,Rent,Monthly rent,18000,Credit Card
+2026-09-01,Dining,Cafe,1088,Cash
+2026-09-02,Shopping,Shoes,829,Cash
+2026-09-03,Dining,Restaurant dinner,1251,Debit Card
+2026-09-03,Entertainment,Game purchase,849,Credit Card
+2026-09-05,Utilities,Electricity bill,2320,Credit Card
+2026-09-07,Utilities,Internet bill,999,UPI
+2026-09-07,Dining,Restaurant dinner,793,UPI
+2026-09-09,Dining,Restaurant dinner,960,Credit Card
+2026-09-09,Transport,Metro card,178,Credit Card
+2026-09-09,Transport,Cab ride,348,Credit Card
+2026-09-12,Transport,Cab ride,351,Credit Card
+2026-09-13,Groceries,Local market,545,Cash
+2026-09-15,Dining,Cafe,797,Debit Card
+2026-09-15,Transport,Fuel,616,UPI
+2026-09-17,Dining,Restaurant dinner,693,Credit Card
+2026-09-17,Entertainment,Concert,700,Credit Card
+2026-09-19,Groceries,Big Basket,1517,UPI
+2026-09-20,Groceries,Local market,439,UPI
+2026-09-20,Groceries,Milk and eggs,467,UPI
+2026-09-20,Transport,Metro card,601,Credit Card
+2026-09-21,Entertainment,Concert,1073,Credit Card
+2026-09-22,Groceries,Supermarket,1495,UPI
+2026-09-22,Dining,Lunch with friends,1471,Cash
+2026-09-22,Transport,Fuel,627,Credit Card
+2026-09-23,Transport,Cab ride,411,Credit Card
+2026-09-24,Transport,Cab ride,626,Credit Card
+2026-09-25,Shopping,Shoes,1871,UPI
+2026-09-28,Groceries,Big Basket,680,Credit Card
+2026-09-29,Transport,Cab ride,130,Credit Card
+2026-09-29,Entertainment,Movie tickets,1129,Credit Card
+2026-09-30,Transport,Cab ride,166,Credit Card
+2026-10-01,Rent,Monthly rent,18000,Credit Card
+2026-10-01,Transport,Auto rickshaw,257,Cash
+2026-10-03,Groceries,Local market,2108,Debit Card
+2026-10-04,Entertainment,Concert,1098,Credit Card
+2026-10-04,Shopping,Home items,5687,UPI
+2026-10-05,Utilities,Electricity bill,2559,Credit Card
+2026-10-06,Dining,Food delivery,830,Cash
+2026-10-06,Dining,Food delivery,371,Credit Card
+2026-10-06,Entertainment,Concert,794,Debit Card
+2026-10-07,Utilities,Internet bill,999,Credit Card
+2026-10-07,Transport,Fuel,531,Credit Card
+2026-10-10,Groceries,Big Basket,1046,Credit Card
+2026-10-10,Transport,Cab ride,293,UPI
+2026-10-11,Transport,Metro card,345,Cash
+2026-10-14,Groceries,Big Basket,561,UPI
+2026-10-18,Groceries,Milk and eggs,1745,Credit Card
+2026-10-18,Groceries,Big Basket,319,Credit Card
+2026-10-18,Groceries,Supermarket,373,Cash
+2026-10-19,Groceries,Local market,1431,UPI
+2026-10-20,Dining,Restaurant dinner,466,Debit Card
+2026-10-21,Transport,Auto rickshaw,581,Credit Card
+2026-10-22,Groceries,Big Basket,811,Credit Card
+2026-10-22,Transport,Fuel,609,Credit Card
+2026-10-24,Health,Doctor visit,1584,Debit Card
+2026-10-25,Dining,Food delivery,1296,Credit Card
+2026-10-26,Dining,Lunch with friends,658,UPI
+2026-10-28,Dining,Restaurant dinner,482,Credit Card
+2026-10-28,Transport,Cab ride,541,UPI
+2026-10-29,Groceries,Local market,1032,Credit Card
+2026-10-29,Dining,Cafe,994,Credit Card
+2026-10-31,Transport,Fuel,345,UPI
+2026-11-01,Rent,Monthly rent,18000,Credit Card
+2026-11-01,Groceries,Local market,1364,Debit Card
+2026-11-01,Transport,Cab ride,107,Credit Card
+2026-11-02,Entertainment,Streaming plan,770,Debit Card
+2026-11-03,Transport,Fuel,300,Credit Card
+2026-11-05,Utilities,Electricity bill,2420,Credit Card
+2026-11-06,Entertainment,Game purchase,1023,UPI
+2026-11-07,Utilities,Internet bill,999,Debit Card
+2026-11-07,Dining,Food delivery,1011,Credit Card
+2026-11-08,Transport,Cab ride,263,Credit Card
+2026-11-09,Groceries,Milk and eggs,390,Cash
+2026-11-10,Dining,Restaurant dinner,737,UPI
+2026-11-12,Groceries,Big Basket,1183,Debit Card
+2026-11-13,Groceries,Local market,2142,Cash
+2026-11-13,Dining,Restaurant dinner,755,Credit Card
+2026-11-13,Dining,Cafe,1272,Credit Card
+2026-11-13,Transport,Cab ride,309,Cash
+2026-11-14,Dining,Lunch with friends,1337,Cash
+2026-11-15,Dining,Food delivery,1054,UPI
+2026-11-15,Transport,Cab ride,484,Credit Card
+2026-11-15,Shopping,Home items,1892,Credit Card
+2026-11-16,Transport,Metro card,685,Credit Card
+2026-11-17,Transport,Fuel,694,Cash
+2026-11-17,Health,Doctor visit,1599,UPI
+2026-11-20,Groceries,Big Basket,942,Credit Card
+2026-11-20,Health,Doctor visit,2367,Cash
+2026-11-22,Groceries,Supermarket,2185,Debit Card
+2026-11-22,Dining,Lunch with friends,986,Credit Card
+2026-11-22,Dining,Lunch with friends,506,Credit Card
+2026-11-22,Dining,Food delivery,587,Cash
+2026-11-22,Transport,Fuel,146,Cash
+2026-11-23,Transport,Auto rickshaw,453,UPI
+2026-11-23,Entertainment,Movie tickets,205,Debit Card
+2026-11-25,Entertainment,Streaming plan,635,UPI
+2026-11-29,Dining,Lunch with friends,765,UPI

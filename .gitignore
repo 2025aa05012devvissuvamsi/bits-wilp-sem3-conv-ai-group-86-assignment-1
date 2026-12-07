@@ -1,0 +1,20 @@
+# --- secrets / local config ---
+.env
+
+# --- runtime files (created when the app or tests run) ---
+*.db
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# --- documents (kept locally and in the submission ZIP, not pushed) ---
+docs/
+Assignment Instructions.txt
+Conversational_AI_Assignment_*.docx
+*.pdf
+
+# --- packaging output ---
+*.zip
+submission/
