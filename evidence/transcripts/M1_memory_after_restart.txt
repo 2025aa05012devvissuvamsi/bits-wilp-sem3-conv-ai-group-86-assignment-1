@@ -1,0 +1,21 @@
+--- first run ---
+User: 'Set my groceries budget to 7000'
+Bot:  Done. Your Groceries budget is now ₹7,000 per month.
+      [trace] {'intent': 'set_budget', 'confidence': 0.98, 'tool': 'set_budget', 'args': {'category': 'Groceries', 'amount': 7000.0}, 'status': 'ok'}
+
+User: 'How much did I spend in October?'
+Bot:  In October 2026 you spent ₹48,746 across 31 transactions.
+- Rent: ₹18,000
+- Groceries: ₹9,426
+- Shopping: ₹5,687
+      [trace] {'intent': 'monthly_summary', 'confidence': 0.78, 'tool': 'monthly_summary', 'args': {'month': '2026-10'}, 'status': 'ok'}
+
+--- app restarted (new bot object, same database file) ---
+User: 'show my budgets'
+Bot:  Your budgets:
+- Groceries: ₹7,000
+      [trace] {'intent': 'show_budgets', 'confidence': 0.93, 'tool': 'show_budgets', 'args': {}, 'status': 'ok'}
+
+User: 'What about groceries?'
+Bot:  You spent ₹9,426 on Groceries in October 2026 (9 transactions, 19.3% of that month's spending).
+      [trace] {'intent': 'followup', 'confidence': 0.97, 'tool': 'category_spend', 'args': {'category': 'Groceries', 'month': '2026-10'}, 'status': 'ok', 'resolved_intent': 'category_breakdown'}

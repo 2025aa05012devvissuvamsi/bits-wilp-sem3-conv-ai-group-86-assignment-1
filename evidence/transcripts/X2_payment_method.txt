@@ -1,0 +1,15 @@
+User: 'How much did I spend by credit card in October?'
+Bot:  In October 2026 you paid ₹32,473 by Credit Card (16 transactions, 66.6% of that month's spending).
+      [trace] {'intent': 'payment_breakdown', 'confidence': 0.89, 'tool': 'payment_spend', 'args': {'month': '2026-10', 'payment_method': 'Credit Card'}, 'status': 'ok'}
+
+User: 'what about cash'
+Bot:  In October 2026 you paid ₹1,805 by Cash (4 transactions, 3.7% of that month's spending).
+      [trace] {'intent': 'followup', 'confidence': 0.92, 'tool': 'payment_spend', 'args': {'month': '2026-10', 'payment_method': 'Cash'}, 'status': 'ok', 'resolved_intent': 'payment_breakdown'}
+
+User: 'spending by payment method for November'
+Bot:  In November 2026 you spent ₹50,567. By payment method:
+- Credit Card: ₹29,623
+- Cash: ₹7,972
+- Debit Card: ₹6,706
+- UPI: ₹6,266
+      [trace] {'intent': 'payment_breakdown', 'confidence': 0.88, 'tool': 'payment_spend', 'args': {'month': '2026-11', 'payment_method': None}, 'status': 'ok'}

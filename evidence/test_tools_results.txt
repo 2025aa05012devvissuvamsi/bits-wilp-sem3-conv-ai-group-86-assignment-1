@@ -1,0 +1,39 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\vamsi.pappu\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Sisystemsfile\Webservices\Websites\MG2CODE\BITS\SEM3\bits-wilp-sem3-conv-ai-group-86-assignment-1
+configfile: pytest.ini
+plugins: anyio-4.8.0
+collecting ... collected 29 items
+
+tests/test_tools.py::test_monthly_summary_matches_pandas PASSED          [  3%]
+tests/test_tools.py::test_category_spend PASSED                          [  6%]
+tests/test_tools.py::test_top_expenses_sorted_and_limited PASSED         [ 10%]
+tests/test_tools.py::test_compare_months_difference PASSED               [ 13%]
+tests/test_tools.py::test_check_budget_needs_a_saved_budget PASSED       [ 17%]
+tests/test_tools.py::test_bad_month_rejected[2026-13] PASSED             [ 20%]
+tests/test_tools.py::test_bad_month_rejected[october] PASSED             [ 24%]
+tests/test_tools.py::test_bad_month_rejected[2026-1-1] PASSED            [ 27%]
+tests/test_tools.py::test_bad_month_rejected['; DROP TABLE x;--] PASSED  [ 31%]
+tests/test_tools.py::test_bad_month_rejected[None] PASSED                [ 34%]
+tests/test_tools.py::test_bad_month_rejected[5] PASSED                   [ 37%]
+tests/test_tools.py::test_future_month_and_month_without_data_rejected PASSED [ 41%]
+tests/test_tools.py::test_bad_budget_amount_rejected[0] PASSED           [ 44%]
+tests/test_tools.py::test_bad_budget_amount_rejected[-5] PASSED          [ 48%]
+tests/test_tools.py::test_bad_budget_amount_rejected[10000000] PASSED    [ 51%]
+tests/test_tools.py::test_bad_budget_amount_rejected[5000] PASSED        [ 55%]
+tests/test_tools.py::test_bad_budget_amount_rejected[None] PASSED        [ 58%]
+tests/test_tools.py::test_bad_budget_amount_rejected[True] PASSED        [ 62%]
+tests/test_tools.py::test_unknown_category_and_top_n_rejected PASSED     [ 65%]
+tests/test_tools.py::test_tools_outside_allowlist_refused[delete_transactions] PASSED [ 68%]
+tests/test_tools.py::test_tools_outside_allowlist_refused[drop_table] PASSED [ 72%]
+tests/test_tools.py::test_tools_outside_allowlist_refused[__import__] PASSED [ 75%]
+tests/test_tools.py::test_tools_outside_allowlist_refused[] PASSED       [ 79%]
+tests/test_tools.py::test_tools_outside_allowlist_refused[MONTHLY_SUMMARY] PASSED [ 82%]
+tests/test_tools.py::test_transactions_are_never_changed PASSED          [ 86%]
+tests/test_tools.py::test_list_transactions_matches_pandas_and_filters_by_category PASSED [ 89%]
+tests/test_tools.py::test_payment_spend_matches_pandas PASSED            [ 93%]
+tests/test_tools.py::test_payment_filter_on_list_and_bad_method_rejected PASSED [ 96%]
+tests/test_tools.py::test_data_holds_no_card_numbers_or_secrets PASSED   [100%]
+
+============================= 29 passed in 1.91s ==============================

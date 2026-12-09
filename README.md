@@ -88,4 +88,4 @@ set a budget, check a budget, show budgets. Type `help` in the app for examples.
 See CONTRIBUTIONS.md.
 
 ## AI assistance
-Claude (Anthropic) was used to scaffold code and drafts; see section 10 of the report and CONTRIBUTIONS.md.
+Claude (Anthropic) was used to scaffold code and drafts; see section 9 of the report and CONTRIBUTIONS.md.

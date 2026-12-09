@@ -1,0 +1,7 @@
+User: 'How much did I spend in 2026-13?'
+Bot:  That doesn't look like a valid month. Try something like 'October' or '2026-10'.
+      [trace] {'intent': 'monthly_summary', 'confidence': 0.78, 'tool': 'monthly_summary', 'args': {'month': '2026-13'}, 'status': 'tool_error'}
+
+User: 'How much did I spend in 2027-02?'
+Bot:  February 2027 is in the future, so there is no spending to show.
+      [trace] {'intent': 'monthly_summary', 'confidence': 0.78, 'tool': 'monthly_summary', 'args': {'month': '2027-02'}, 'status': 'tool_error'}

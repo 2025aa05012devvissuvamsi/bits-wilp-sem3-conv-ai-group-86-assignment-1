@@ -1,0 +1,11 @@
+User: '   '
+Bot:  Please type a question about your spending. For example: "How much did I spend in October?"
+      [trace] {'intent': None, 'confidence': None, 'tool': None, 'args': None, 'status': 'empty'}
+
+User: 'qwertyuiop asdfghjkl'
+Bot:  I'm not sure what you mean. Did you mean something I can't help with or saying thanks? Type 'help' for examples.
+      [trace] {'intent': 'out_of_scope', 'confidence': 0.34, 'tool': None, 'args': None, 'status': 'low_confidence'}
+
+User: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...'
+Bot:  That message is too long. Please keep it under 300 characters.
+      [trace] {'intent': None, 'confidence': None, 'tool': None, 'args': None, 'status': 'too_long'}

@@ -1,0 +1,6 @@
+User: 'How much did I spend in October?'
+Bot:  In October 2026 you spent ₹48,746 across 31 transactions.
+- Rent: ₹18,000
+- Groceries: ₹9,426
+- Shopping: ₹5,687
+      [trace] {'intent': 'monthly_summary', 'confidence': 0.78, 'tool': 'monthly_summary', 'args': {'month': '2026-10'}, 'status': 'ok'}

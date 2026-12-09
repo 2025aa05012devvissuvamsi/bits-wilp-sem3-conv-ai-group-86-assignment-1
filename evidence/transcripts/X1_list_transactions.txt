@@ -1,0 +1,50 @@
+User: 'How much did I spend in October?'
+Bot:  In October 2026 you spent ₹48,746 across 31 transactions.
+- Rent: ₹18,000
+- Groceries: ₹9,426
+- Shopping: ₹5,687
+      [trace] {'intent': 'monthly_summary', 'confidence': 0.78, 'tool': 'monthly_summary', 'args': {'month': '2026-10'}, 'status': 'ok'}
+
+User: 'show transactions'
+Bot:  All 31 transactions for October 2026 (total ₹48,746):
+01 Oct - Monthly rent (Rent, Credit Card): ₹18,000
+01 Oct - Auto rickshaw (Transport, Cash): ₹257
+03 Oct - Local market (Groceries, Debit Card): ₹2,108
+04 Oct - Concert (Entertainment, Credit Card): ₹1,098
+04 Oct - Home items (Shopping, UPI): ₹5,687
+05 Oct - Electricity bill (Utilities, Credit Card): ₹2,559
+06 Oct - Food delivery (Dining, Cash): ₹830
+06 Oct - Food delivery (Dining, Credit Card): ₹371
+06 Oct - Concert (Entertainment, Debit Card): ₹794
+07 Oct - Internet bill (Utilities, Credit Card): ₹999
+07 Oct - Fuel (Transport, Credit Card): ₹531
+10 Oct - Big Basket (Groceries, Credit Card): ₹1,046
+10 Oct - Cab ride (Transport, UPI): ₹293
+11 Oct - Metro card (Transport, Cash): ₹345
+14 Oct - Big Basket (Groceries, UPI): ₹561
+18 Oct - Supermarket (Groceries, Cash): ₹373
+18 Oct - Milk and eggs (Groceries, Credit Card): ₹1,745
+18 Oct - Big Basket (Groceries, Credit Card): ₹319
+19 Oct - Local market (Groceries, UPI): ₹1,431
+20 Oct - Restaurant dinner (Dining, Debit Card): ₹466
+21 Oct - Auto rickshaw (Transport, Credit Card): ₹581
+22 Oct - Big Basket (Groceries, Credit Card): ₹811
+22 Oct - Fuel (Transport, Credit Card): ₹609
+24 Oct - Doctor visit (Health, Debit Card): ₹1,584
+25 Oct - Food delivery (Dining, Credit Card): ₹1,296
+26 Oct - Lunch with friends (Dining, UPI): ₹658
+28 Oct - Restaurant dinner (Dining, Credit Card): ₹482
+28 Oct - Cab ride (Transport, UPI): ₹541
+29 Oct - Cafe (Dining, Credit Card): ₹994
+29 Oct - Local market (Groceries, Credit Card): ₹1,032
+31 Oct - Fuel (Transport, UPI): ₹345
+      [trace] {'intent': 'list_transactions', 'confidence': 0.9, 'tool': 'list_transactions', 'args': {'month': '2026-10', 'category': None, 'payment_method': None}, 'status': 'ok'}
+
+User: 'show my top 5 expenses in September'
+Bot:  Your top 5 expenses for September 2026:
+1. 01 Sep - Monthly rent (Rent): ₹18,000
+2. 05 Sep - Electricity bill (Utilities): ₹2,320
+3. 25 Sep - Shoes (Shopping): ₹1,871
+4. 19 Sep - Big Basket (Groceries): ₹1,517
+5. 22 Sep - Supermarket (Groceries): ₹1,495
+      [trace] {'intent': 'top_expenses', 'confidence': 0.93, 'tool': 'top_expenses', 'args': {'month': '2026-09', 'n': 5, 'category': None}, 'status': 'ok'}

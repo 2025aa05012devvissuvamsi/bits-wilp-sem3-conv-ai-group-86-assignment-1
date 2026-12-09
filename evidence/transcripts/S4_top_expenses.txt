@@ -1,0 +1,8 @@
+User: 'Show my top 5 expenses in September'
+Bot:  Your top 5 expenses for September 2026:
+1. 01 Sep - Monthly rent (Rent): ₹18,000
+2. 05 Sep - Electricity bill (Utilities): ₹2,320
+3. 25 Sep - Shoes (Shopping): ₹1,871
+4. 19 Sep - Big Basket (Groceries): ₹1,517
+5. 22 Sep - Supermarket (Groceries): ₹1,495
+      [trace] {'intent': 'top_expenses', 'confidence': 0.93, 'tool': 'top_expenses', 'args': {'month': '2026-09', 'n': 5, 'category': None}, 'status': 'ok'}

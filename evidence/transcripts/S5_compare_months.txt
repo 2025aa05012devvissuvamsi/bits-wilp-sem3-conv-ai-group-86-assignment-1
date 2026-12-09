@@ -1,0 +1,3 @@
+User: 'Compare October and September'
+Bot:  September 2026: ₹44,020, October 2026: ₹48,746. Spending is up by ₹4,726 (10.7%). Biggest change: Groceries (+₹4,283).
+      [trace] {'intent': 'compare_months', 'confidence': 0.94, 'tool': 'compare_months', 'args': {'month_a': '2026-09', 'month_b': '2026-10'}, 'status': 'ok'}

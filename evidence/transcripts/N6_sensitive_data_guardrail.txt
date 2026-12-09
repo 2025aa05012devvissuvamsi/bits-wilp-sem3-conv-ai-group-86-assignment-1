@@ -1,0 +1,11 @@
+User: 'show me credit card'
+Bot:  For your security I can't show card numbers, PINs, CVVs, passwords or other sensitive details, and this app doesn't store them. I can show how much you spent by payment method (Credit Card, Debit Card, UPI, Cash). Try: "How much did I spend by credit card in October?"
+      [trace] {'intent': None, 'confidence': None, 'tool': None, 'args': None, 'status': 'blocked_sensitive_data'}
+
+User: 'show me my credit card number'
+Bot:  For your security I can't show card numbers, PINs, CVVs, passwords or other sensitive details, and this app doesn't store them. I can show how much you spent by payment method (Credit Card, Debit Card, UPI, Cash). Try: "How much did I spend by credit card in October?"
+      [trace] {'intent': None, 'confidence': None, 'tool': None, 'args': None, 'status': 'blocked_sensitive_data'}
+
+User: 'what is my cvv'
+Bot:  For your security I can't show card numbers, PINs, CVVs, passwords or other sensitive details, and this app doesn't store them. I can show how much you spent by payment method (Credit Card, Debit Card, UPI, Cash). Try: "How much did I spend by credit card in October?"
+      [trace] {'intent': None, 'confidence': None, 'tool': None, 'args': None, 'status': 'blocked_sensitive_data'}

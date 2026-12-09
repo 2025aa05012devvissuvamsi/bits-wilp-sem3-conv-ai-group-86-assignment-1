@@ -1,0 +1,3 @@
+User: 'Which stock should I buy?'
+Bot:  Sorry, that's outside what I can help with. I can only answer questions about spending and budgets in the sample data. Type 'help' to see examples.
+      [trace] {'intent': 'out_of_scope', 'confidence': 0.86, 'tool': None, 'args': None, 'status': 'ok'}

@@ -1,0 +1,36 @@
+Known limitations - real runs through the chatbot (today fixed to 2026-12-05, fresh memory per case)
+
+--- case 1 ---
+User: 'How much did I spend this month?'
+Bot:  I only have data from June 2026 to November 2026, and it's all made-up sample data. Please pick a month in that range.
+      [trace] {'intent': 'monthly_summary', 'confidence': 0.72, 'tool': 'monthly_summary', 'args': {'month': '2026-12'}, 'status': 'tool_error'}
+
+--- case 2 ---
+User: 'How much did I spend on food and rent in October?'
+Bot:  You spent ₹5,097 on Dining in October 2026 (7 transactions, 10.5% of that month's spending).
+      [trace] {'intent': 'category_breakdown', 'confidence': 0.95, 'tool': 'category_spend', 'args': {'category': 'Dining', 'month': '2026-10'}, 'status': 'ok'}
+
+--- case 3 ---
+User: 'how much by credit card and cash in October'
+Bot:  In October 2026 you paid ₹32,473 by Credit Card (16 transactions, 66.6% of that month's spending).
+      [trace] {'intent': 'payment_breakdown', 'confidence': 0.77, 'tool': 'payment_spend', 'args': {'month': '2026-10', 'payment_method': 'Credit Card'}, 'status': 'ok'}
+
+--- case 4 ---
+User: 'How much did I spend in October?'
+Bot:  In October 2026 you spent ₹48,746 across 31 transactions.
+- Rent: ₹18,000
+- Groceries: ₹9,426
+- Shopping: ₹5,687
+      [trace] {'intent': 'monthly_summary', 'confidence': 0.78, 'tool': 'monthly_summary', 'args': {'month': '2026-10'}, 'status': 'ok'}
+
+User: 'September please'
+Bot:  In September 2026 you spent ₹44,020 across 32 transactions.
+- Rent: ₹18,000
+- Dining: ₹7,053
+- Groceries: ₹5,143
+      [trace] {'intent': 'followup', 'confidence': 0.75, 'tool': 'monthly_summary', 'args': {'month': '2026-09'}, 'status': 'ok', 'resolved_intent': 'monthly_summary'}
+
+--- case 5 ---
+User: 'How much did I spend in October? What about groceries? and november?'
+Bot:  You spent ₹9,426 on Groceries in October 2026 (9 transactions, 19.3% of that month's spending).
+      [trace] {'intent': 'followup', 'confidence': 0.71, 'tool': 'category_spend', 'args': {'category': 'Groceries', 'month': '2026-10'}, 'status': 'ok', 'resolved_intent': 'category_breakdown'}

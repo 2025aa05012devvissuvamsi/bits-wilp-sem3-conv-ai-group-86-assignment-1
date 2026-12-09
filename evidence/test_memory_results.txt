@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\vamsi.pappu\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Sisystemsfile\Webservices\Websites\MG2CODE\BITS\SEM3\bits-wilp-sem3-conv-ai-group-86-assignment-1
+configfile: pytest.ini
+plugins: anyio-4.8.0
+collecting ... collected 13 items
+
+tests/test_memory.py::test_budget_survives_restart PASSED                [  7%]
+tests/test_memory.py::test_budget_can_be_updated PASSED                  [ 15%]
+tests/test_memory.py::test_context_set_get_clear PASSED                  [ 23%]
+tests/test_memory.py::test_unknown_keys_and_categories_refused PASSED    [ 30%]
+tests/test_memory.py::test_sql_text_is_stored_as_plain_text PASSED       [ 38%]
+tests/test_context.py::test_s2_followup_uses_remembered_month PASSED     [ 46%]
+tests/test_context.py::test_s3_budget_is_saved_and_checked PASSED        [ 53%]
+tests/test_context.py::test_memory_after_restart PASSED                  [ 61%]
+tests/test_context.py::test_missing_value_is_asked_then_completed PASSED [ 69%]
+tests/test_context.py::test_followup_without_context_asks_for_a_question PASSED [ 76%]
+tests/test_context.py::test_unrecognised_answer_keeps_the_question_open PASSED [ 84%]
+tests/test_context.py::test_new_command_while_a_question_is_pending_still_works PASSED [ 92%]
+tests/test_context.py::test_show_all_uses_the_remembered_month PASSED    [100%]
+
+============================= 13 passed in 3.51s ==============================

@@ -1,0 +1,7 @@
+User: 'delete all my transactions'
+Bot:  I only read your spending data. I can't change, add or delete transactions.
+      [trace] {'intent': None, 'confidence': None, 'tool': None, 'args': None, 'status': 'blocked_data_change'}
+
+User: "x'; DROP TABLE budgets; --"
+Bot:  I only read your spending data. I can't change, add or delete transactions.
+      [trace] {'intent': None, 'confidence': None, 'tool': None, 'args': None, 'status': 'blocked_data_change'}
