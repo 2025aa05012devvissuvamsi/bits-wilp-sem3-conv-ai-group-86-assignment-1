@@ -31,7 +31,7 @@ data/                  generate_transactions.py, transactions.csv, intents.csv
 scripts/               run_scenarios.py, evaluate_intents.py (create the evidence files)
 tests/                 pytest suite
 evidence/              real transcripts, test output, intent accuracy
-report/                technical report (architecture, use cases, test results)
+report/                technical report PDF (in the submission ZIP; not pushed to GitHub)
 ```
 
 ## Prerequisites

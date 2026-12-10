@@ -13,6 +13,7 @@ __pycache__/
 Assignment Instructions.txt
 Conversational_AI_Assignment_*.docx
 *.pdf
+report/
 
 # --- packaging output ---
 *.zip
