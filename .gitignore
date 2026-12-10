@@ -10,7 +10,6 @@ __pycache__/
 .venv/
 
 # --- documents (kept locally and in the submission ZIP, not pushed) ---
-docs/
 Assignment Instructions.txt
 Conversational_AI_Assignment_*.docx
 *.pdf
@@ -18,6 +17,7 @@ Conversational_AI_Assignment_*.docx
 # --- packaging output ---
 *.zip
 submission/
+scripts/build_submission_zip.py
 
 # --- video voice-over scripts (local only, for recording) ---
 VoiceOver_*

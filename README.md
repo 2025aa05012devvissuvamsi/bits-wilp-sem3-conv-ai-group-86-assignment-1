@@ -17,7 +17,7 @@ Project number: A=5798, B=5622, C=5046, D=5012 -> sum 21,478 -> 21,478 mod 50 = 
 | **L4 Tools** | Allowlisted, read-only pandas functions behind a validating router |
 | **L5 Memory** | SQLite: saved budgets (persist) and conversation context (month, category, last topic, pending question) |
 
-## Architecture (short version, diagrams are in docs/architecture.md)
+## Architecture (short version, diagrams are in report section 3)
 `message -> clean + threat check -> intent classifier + slot extractor -> dialogue handler
 (reads/writes memory) -> tool router (validates, runs one allowlisted tool) -> response template -> reply`
 
@@ -31,7 +31,7 @@ data/                  generate_transactions.py, transactions.csv, intents.csv
 scripts/               run_scenarios.py, evaluate_intents.py (create the evidence files)
 tests/                 pytest suite
 evidence/              real transcripts, test output, intent accuracy
-docs/                  architecture, use cases, test results
+report/                technical report (architecture, use cases, test results)
 ```
 
 ## Prerequisites
