@@ -17,7 +17,6 @@ ZIP_NAME = "Group_86_A1_PhaseI"
 REPO_URL = "https://github.com/2025aa05012devvissuvamsi/bits-wilp-sem3-conv-ai-group-86-assignment-1"
 REPORT_PDF = "report/Group_86_A1_PhaseI_Report.pdf"
 REPORT_DOCX = "report/Group_86_A1_PhaseI_Report.docx"
-SCREENSHOTS_DOC = "Screenshots_Prayogashaala_Group_86.docx"
 
 # (path in the project, path inside the ZIP)
 FILES = [
@@ -30,8 +29,7 @@ FILES = [
     ("CONTRIBUTIONS.md", "CONTRIBUTIONS.md"),
     ("STREAM_LINK.txt", "STREAM_LINK.txt"),
     ("86_Contribution.xlsx", "86_Contribution.xlsx"),
-    (SCREENSHOTS_DOC, "evidence/screenshots/" + SCREENSHOTS_DOC),
-]
+]  # screenshots are embedded in the report PDF (27 figures), so no separate screenshots file
 FOLDERS = ["src", "tests", "scripts", "data", "evidence", "docs"]
 
 # never packaged: runtime files, secrets, local-only material
